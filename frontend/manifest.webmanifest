@@ -1,0 +1,10 @@
+{
+  "name": "Lingora AI — English Learning",
+  "short_name": "Lingora AI",
+  "description": "Learn English step by step with your Panda AI tutor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#102c3b",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

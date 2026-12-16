@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102c3b">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Clarify AI — Learn English with a friendly Panda teacher</title>
+<meta name="description" content="Clarify AI: learn spoken English step by step from beginner to advanced with an animated Panda tutor. Learn Globally. Speak Confidently. Grow Together.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='55' r='34' fill='%23fff' stroke='%230E2A3D' stroke-width='4'/%3E%3Ccircle cx='26' cy='26' r='13' fill='%230E2A3D'/%3E%3Ccircle cx='74' cy='26' r='13' fill='%230E2A3D'/%3E%3Cellipse cx='38' cy='50' rx='9' ry='11' fill='%230E2A3D'/%3E%3Cellipse cx='62' cy='50' rx='9' ry='11' fill='%230E2A3D'/%3E%3Ccircle cx='38' cy='51' r='3.4' fill='%23fff'/%3E%3Ccircle cx='62' cy='51' r='3.4' fill='%23fff'/%3E%3Cpath d='M44 66 Q50 72 56 66' stroke='%230E2A3D' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+
+  <header class="topbar" role="banner">
+    <a class="brand" href="#/home" aria-label="Clarify AI home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 100 100" width="28" height="28"><circle cx="50" cy="55" r="34" fill="#fff" stroke="#0E2A3D" stroke-width="4"/><circle cx="26" cy="26" r="13" fill="#0E2A3D"/><circle cx="74" cy="26" r="13" fill="#0E2A3D"/><ellipse cx="38" cy="50" rx="9" ry="11" fill="#0E2A3D"/><ellipse cx="62" cy="50" rx="9" ry="11" fill="#0E2A3D"/><circle cx="38" cy="51" r="3.4" fill="#fff"/><circle cx="62" cy="51" r="3.4" fill="#fff"/><path d="M44 66 Q50 72 56 66" stroke="#0E2A3D" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">LINGORA <b>AI</b></span>
+    </a>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="btn-search" aria-label="Search lessons" title="Search lessons">🔍</button>
+      <button class="icon-btn" id="btn-notify" aria-label="Notifications" title="Notifications">🔔<span class="notif-dot" id="notif-dot" hidden></span></button>
+      <button class="avatar-btn" id="btn-profile" aria-label="Your profile"><span id="avatar-initials">?</span></button>
+    </div>
+  </header>
+
+  <div class="search-panel" id="search-panel" hidden>
+    <input type="search" id="search-input" placeholder="Search lessons… e.g. alphabet, greetings, tenses" aria-label="Search lessons" autocomplete="off">
+    <div class="search-results" id="search-results" role="listbox"></div>
+  </div>
+
+  <div class="pop-panel" id="notif-panel" hidden role="dialog" aria-label="Notifications"></div>
+
+  <main id="view" class="view" tabindex="-1"><!-- page content rendered here --></main>
+
+  <div class="toast-wrap" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <nav class="app-nav" id="app-nav" aria-label="Primary">
+    <a href="#/home" data-nav="home"><span class="nav-ic" aria-hidden="true">🏠</span><span>Home</span></a>
+    <a href="#/learn" data-nav="learn"><span class="nav-ic" aria-hidden="true">📚</span><span>Learn</span></a>
+    <a href="#/practice" data-nav="practice"><span class="nav-ic" aria-hidden="true">🎯</span><span>Practice</span></a>
+    <a href="#/panda" data-nav="panda"><span class="nav-ic panda-ic" aria-hidden="true">🐼</span><span>Panda AI</span></a>
+    <a href="#/global" data-nav="global" class="nav-wide"><span class="nav-ic" aria-hidden="true">🌍</span><span>Global</span></a>
+    <a href="#/wallet" data-nav="wallet" class="nav-wide"><span class="nav-ic" aria-hidden="true">🪙</span><span>Wallet</span></a>
+    <a href="#/profile" data-nav="profile" class="nav-wide"><span class="nav-ic" aria-hidden="true">👤</span><span>Profile</span></a>
+    <a href="#/more" data-nav="more" class="nav-narrow"><span class="nav-ic" aria-hidden="true">☰</span><span>More</span></a>
+  </nav>
+
+  <footer class="app-credit">
+    <span class="credit-text">Developed by Deepak Kumar</span>
+  </footer>
+</div>
+
+<script src="js/store.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/mascot.js"></script>
+<script src="js/pages/onboarding.js"></script>
+<script src="js/pages/auth.js"></script>
+<script src="js/pages/home.js"></script>
+<script src="js/pages/learn.js"></script>
+<script src="js/pages/lesson.js"></script>
+<script src="js/pages/practice.js"></script>
+<script src="js/pages/panda.js"></script>
+<script src="js/pages/global.js"></script>
+<script src="js/pages/wallet.js"></script>
+<script src="js/pages/profile.js"></script>
+<script src="js/pages/more.js"></script>
+<script src="js/pages/community.js"></script>
+<script src="js/pages/career.js"></script>
+<script src="js/pages/ads.js"></script>
+<script src="js/pages/admin.js"></script>
+<script src="js/app.js"></script>
+<script>
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+  }
+</script>
+</body>
+</html>

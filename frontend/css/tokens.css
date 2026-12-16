@@ -1,0 +1,99 @@
+/* LINGORA AI — design tokens
+   Palette inspired by the mascot reference: deep navy/teal, warm cream,
+   soft sky blue, restrained golden yellow. */
+
+:root {
+  /* Core palette */
+  --navy: #0E2A3D;
+  --navy-soft: #163A50;
+  --teal: #0F4C5C;
+  --teal-bright: #14706B;
+  --cream: #FAF6EC;
+  --cream-deep: #F3ECDC;
+  --sky: #8FCFE8;
+  --sky-soft: #DCF1F9;
+  --gold: #F2B705;
+  --gold-deep: #D9A404;
+
+  /* Semantic (light theme) */
+  --bg: var(--cream);
+  --surface: #FFFFFF;
+  --surface-2: var(--sky-soft);
+  --ink: var(--navy);
+  --muted: #5C7385;
+  --line: #E7DFCE;
+  --accent: var(--teal);
+  --accent-ink: #FFFFFF;
+  --accent-hover: #0B3D4A;
+  --highlight: var(--gold);
+  --highlight-ink: #3A2E00;
+  --ok: #1F7A4D;
+  --ok-soft: #E2F4EA;
+  --bad: #C0392B;
+  --bad-soft: #FBE9E7;
+  --warn: #9A6B00;
+  --warn-soft: #FCF3D8;
+
+  /* Shape & depth */
+  --r-sm: 10px;
+  --r: 16px;
+  --r-lg: 24px;
+  --shadow-1: 0 1px 2px rgba(14, 42, 61, .06), 0 4px 14px rgba(14, 42, 61, .06);
+  --shadow-2: 0 8px 30px rgba(14, 42, 61, .14);
+
+  /* Spacing scale */
+  --s1: 6px; --s2: 10px; --s3: 16px; --s4: 24px; --s5: 36px; --s6: 52px;
+
+  /* Typography */
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fs-base: 16px;
+  --fs-sm: 13.5px;
+  --fs-lg: 19px;
+  --fs-xl: 24px;
+  --fs-2xl: 32px;
+
+  /* Layout */
+  --topbar-h: 56px;
+  --nav-h: 58px;
+  --credit-h: 26px;
+  --maxw: 1080px;
+
+  /* Motion */
+  --ease: cubic-bezier(.22, .8, .3, 1);
+  --speed: .28s;
+}
+
+[data-theme="dark"] {
+  --bg: #0A1C27;
+  --surface: #12293A;
+  --surface-2: #17354A;
+  --ink: #EAF3F7;
+  --muted: #9DB6C4;
+  --line: #23425A;
+  --accent: #3FA9C4;
+  --accent-ink: #06222D;
+  --accent-hover: #57BCD6;
+  --highlight: #F5C542;
+  --highlight-ink: #2A2100;
+  --ok: #58C993;
+  --ok-soft: #123528;
+  --bad: #E88B7E;
+  --bad-soft: #3A1A16;
+  --warn: #E8C35C;
+  --warn-soft: #35290B;
+  --cream-deep: #0E2332;
+  --sky-soft: #17354A;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, .3), 0 6px 18px rgba(0, 0, 0, .25);
+  --shadow-2: 0 10px 34px rgba(0, 0, 0, .4);
+}
+
+/* Font-scale accessibility control (settings) */
+html { font-size: calc(var(--fs-base) * var(--font-scale, 1)); }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --speed: .01s; }
+}
+html[data-reduced-motion="true"] * {
+  animation-duration: .01s !important;
+  transition-duration: .01s !important;
+}
